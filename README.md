@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة urbanairship للغة APL
 
 مكتبة urbanairship للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `urbanairship`.
